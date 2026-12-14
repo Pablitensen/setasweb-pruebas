@@ -1,0 +1,15 @@
+# SETAS
+
+> SETAS es un productor local de gírgolas (hongos ostra) frescas en Lanús, Buenos Aires, Argentina. Cosecha en el día y vende bandejas de 250 g con entrega a domicilio por zonas de Lanús o retiro en un punto acordado.
+
+## Datos clave
+- Producto: gírgolas frescas cosechadas en el día, bandeja de 250 g (rinde 2 a 3 porciones).
+- Precio por bandeja: $4.500 ARS (se actualiza en la web según el día).
+- Conservación: 5 a 7 días en heladera, sin lavar, en su bandeja o bolsa de papel.
+- Zonas de entrega: Lanús Oeste, Lanús Este, Remedios de Escalada, Valentín Alsina y Gerli. También hay punto de retiro sin costo en Lanús.
+- Pago: transferencia bancaria. El pedido se confirma cuando se verifica el pago.
+- Stock: cupo diario limitado; la web muestra las bandejas disponibles de hoy.
+- Naturalmente sin gluten y de origen vegetal.
+
+## Páginas
+- [Inicio y pedidos](https://setas.com.ar/): información del producto, zonas de entrega, preguntas frecuentes y formulario de pedido.
